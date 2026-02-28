@@ -1,0 +1,7 @@
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\obj\x86\Debug\winforms_monecit.Form1.resources
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\obj\x86\Debug\winforms_monecit.Properties.Resources.resources
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\obj\x86\Debug\winforms_monecit.csproj.GenerateResource.Cache
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\bin\Debug\winforms_monecit.exe
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\bin\Debug\winforms_monecit.pdb
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\obj\x86\Debug\winforms_monecit.exe
+c:\users\user\documents\visual studio 2010\Projects\winforms_monecit\winforms_monecit\obj\x86\Debug\winforms_monecit.pdb
